@@ -32,5 +32,4 @@ Studio crash / members form / admin desk
 
 - Site: https://epg.monster  
 - Members: https://my.epg.monster  
-- Studio crash handshake: https://onoj.wtf/handshake-issues  
 - Projects: https://github.com/users/gratefulnuckle?tab=projects  
