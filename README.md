@@ -7,20 +7,30 @@ Public **issue tracker** for the epg.monster product family. Issues only — no 
 | **epg.monster** (website / members / API) | **Private project** | **Private** | **Public** (this repo) | [epg.monster](https://github.com/users/gratefulnuckle/projects/1) |
 | **epg.monster Studio** (desktop client) | **Open project** | **Open** | **Public** (this repo) | [epg.monster studio](https://github.com/users/gratefulnuckle/projects/2) |
 
-- Website app/API source stays **private**. Issues for it are **public** on this repo and the **epg.monster** project board.
-- Studio is an **open project**. Its issues are **public** on this repo and the **epg.monster studio** project board.
+## Privacy (public board)
+
+This repo is a **summary board**, not a full crash dump mirror.
+
+| On GitHub (public) | Private (admin / MariaDB / `issues.md`) |
+|--------------------|------------------------------------------|
+| Internal ID (`ISS-…`) | Full report body |
+| Product / source / severity labels | Member **username**, email |
+| Short title + truncated summary | Full stack traces / `issue.json` payload |
+| Reporter: **API submission** (never a username) | Feed slugs, local paths, diagnostics |
+
+Secrets, emails, IPs, OS home paths, and access keys are scrubbed before publish.
 
 ## How reports land here
-
-Clients and portals **do not** write to GitHub directly.
 
 ```
 Studio crash / members form / admin desk
         →  epg.monster API
         →  MariaDB (private detail)
-        →  scrubbed GitHub Issue (this repo)
+        →  scrubbed short GitHub Issue (this repo)
         →  Project board (website vs studio)
 ```
+
+Clients never write to GitHub directly.
 
 ## Labels
 
