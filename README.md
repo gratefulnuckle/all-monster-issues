@@ -1,11 +1,14 @@
 # all-monster-issues
 
-Public **issue tracker** for the epg.monster product family.
+Public **issue tracker** for the epg.monster product family. Issues only — no website source.
 
-| Product | Code | Issues | Project board |
-|---------|------|--------|----------------|
-| **epg.monster** (website / members / API) | **Private** | **Public** (this repo) | [epg.monster](https://github.com/users/gratefulnuckle/projects/1) |
-| **epg.monster Studio** (desktop client) | **Open project** | **Public** (this repo) | [epg.monster studio](https://github.com/users/gratefulnuckle/projects/2) |
+| Product | Kind | Code | Issues | Project board |
+|---------|------|------|--------|----------------|
+| **epg.monster** (website / members / API) | **Private project** | **Private** | **Public** (this repo) | [epg.monster](https://github.com/users/gratefulnuckle/projects/1) |
+| **epg.monster Studio** (desktop client) | **Open project** | **Open** | **Public** (this repo) | [epg.monster studio](https://github.com/users/gratefulnuckle/projects/2) |
+
+- Website app/API source stays **private**. Issues for it are **public** on this repo and the **epg.monster** project board.
+- Studio is an **open project**. Its issues are **public** on this repo and the **epg.monster studio** project board.
 
 ## How reports land here
 
@@ -19,10 +22,6 @@ Studio crash / members form / admin desk
         →  Project board (website vs studio)
 ```
 
-- Website app source stays **private**.
-- Studio remains an **open** project (its code lives in its own public repo when published).
-- **This repo has no website code** — issues and project boards only.
-
 ## Labels
 
 - `product:website` · `product:studio`
@@ -34,3 +33,4 @@ Studio crash / members form / admin desk
 - Site: https://epg.monster  
 - Members: https://my.epg.monster  
 - Studio crash handshake: https://onoj.wtf/handshake-issues  
+- Projects: https://github.com/users/gratefulnuckle?tab=projects  
